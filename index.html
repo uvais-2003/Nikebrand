@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nike</title>
+    <!-- tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- flowbite -->
+     <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <!-- bootsrap
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous"> -->
+    <!-- googlefonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- fontawsome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <!-- icon -->
+      <link rel="icon" type="image/png" href="https://i.pinimg.com/736x/3f/32/d2/3f32d23149faa2c9a104654616ad0028.jpg">
+</head>
+<body>
+
+    <div style="display: flex; padding-top: 5px; padding-bottom: 5px; background-color: rgba(220, 220, 220, 0.329);">
+        <img src="https://upload.wikimedia.org/wikipedia/en/thumb/3/37/Jumpman_logo.svg/1200px-Jumpman_logo.svg.png" style="padding-top: 5px; width: 20px; height: 20px; margin-left: 95px;"  alt="">
+        <p style="padding-left: 900px; justify-content: space-between;"><b>Find a Store   |   Help   |   Join Us   |   Sign In</b></p>
+    </div>
+
+    <!-- navbar -->
+
+
+<nav class="bg-white border-gray-200 dark:bg-gray-900">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+  <a href="https://flowbite.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
+      <img src="https://dt2sdf0db8zob.cloudfront.net/wp-content/uploads/2018/12/image3-37.png" class="h-15 w-25" alt="Flowbite Logo" />
+      <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white"></span>
+  </a>
+  <div class="flex md:order-2">
+    <button type="button" data-collapse-toggle="navbar-search" aria-controls="navbar-search" aria-expanded="false" class="md:hidden text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 rounded-lg text-sm p-2.5 me-1">
+      <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20">
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z"/>
+      </svg>
+      <span class="sr-only">Search</span>
+    </button>
+    <div class="relative hidden md:block">
+      <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
+        <svg class="w-4 h-4 text-gray-500 dark:text-gray-400" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20">
+          <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z"/>
+        </svg>
+        <span class="sr-only">Search icon</span>
+        <!-- <i class="fa-regular fa-heart"></i>
+    <i class="fa-solid fa-bag-shopping"></i> -->
+      </div>
+      <input type="text" id="search-navbar" class="block w-full p-2 ps-10 text-sm text-gray-900 border border-gray-300 rounded-lg bg-gray-50 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder="Search...">
+    </div>
+    <button data-collapse-toggle="navbar-search" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600" aria-controls="navbar-search" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+        </svg>
+    </button>
+  </div>
+    <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-search">
+      <div class="relative mt-3 md:hidden">
+        <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
+          <svg class="w-4 h-4 text-gray-500 dark:text-gray-400" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z"/>
+          </svg>
+        </div>
+        <input type="text" id="search-navbar" class="block w-full p-2 ps-10 text-sm text-gray-900 border border-gray-300 rounded-lg bg-gray-50 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder="Search...">
+        
+      </div>
+      <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-gray-100 rounded-lg bg-gray-50 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700">
+        <li>
+          <a href="#" class="block py-2 px-3 text-white bg-blue-700 rounded-sm md:bg-transparent md:text-blue-700 md:p-0 md:dark:text-blue-500" aria-current="page"></a>
+        </li>
+        <li>
+          <a href="#" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 md:dark:hover:text-blue-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">New & Featured</a>
+        </li>
+        <li>
+          <a href="#" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Men</a>
+        </li>
+        <li>
+          <a href="#" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Women</a>
+        </li>
+        <li>
+          <a href="#" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Kids</a>
+        </li>
+        <li>
+          <a href="#" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Sale</a>
+        </li>
+        <li>
+          <a href="#" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 md:p-0 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">SNKRS</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div style="background-color: rgba(220, 220, 220, 0.329); justify-content: center; text-align: center;">
+    <p><b>New Styles On Sale: Up To 40% Off</b></p>
+    <p style="text-decoration: underline;">Shop All Our New Markdowns</p>
+</div>
+
+<!-- banner -->
+ <section>
+<div class="vid">
+    <video style=" width:100%; height:auto;" autoplay muted loop src="./854008-hd_1920_1080_30fps.mp4"></video>
+</div>
+</section>
+
+
+<section>
+    <div style="text-align: center; padding-top: 50px; padding-bottom: 50px;">
+    <p><b>Level Up</b></p>
+    <br>
+    <h1 class="text-6xl"><b>VOMERO PLUS</b></h1>
+    <br>
+    <p><b>More cushioned. More comfort. More running.</b></p>
+    <br>
+    <button class="border border-black rounded-3xl bg-black text-white w-20 h-10 hover:bg-gray-900"><b>Shop</b></button>  <button class="border border-black rounded-3xl bg-black text-white  w-30 h-10 hover:bg-gray-900" > <b>Learn More</b></button>
+    </div>
+</section>
+
+<!-- <section>
+<h3 class="text-2xl m-10">Featured</h3>
+    <div class="grid h-48 grid-cols-2 place-content-stretch  ..." >
+       <div class="bg-[url(https://www.nike.com.kw/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw08328948/nk/65d/a/f/6/7/f/65daf67f_929d_411d_bd9b_d6a3162bea41.jpg?sw=700&sh=700&sm=fit&q=100&strip=false)] ..."  >
+        <p><b>Nike International Running Package</b></p>
+    <h1><b>Rebel Legacy</b></h1>
+    <button>Get Notified</button>
+       </div> 
+       <div class="bg-[url(https://www.nike.com.kw/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw9af0360e/nk/8d9/8/0/8/3/a/8d98083a_6dca_4aca_a080_0a19cb13d776.jpg?sw=700&sh=700&sm=fit&q=100&strip=false)] ..." >
+         <p><b>'Birthday Cake'</b></p>
+    <h1><b>A'One</b></h1>
+    <button>Shop</button>
+       </div> 
+       <div class="bg-[url(https://kn    ickgasm.com/cdn/shop/files/Nike-Air-Force-1-x-Skull-N-Roses-Halloween-Knickgasm-1381.jpg?v=1734418962)] ..." >
+        <p><b></b></p>
+    <h1><b>Flex Runner</b></h1>
+    <button>Shop</button>
+       </div> 
+       <div class="bg-[url(https://editorialist.com/web/2025/1/034/040/836/34040836~grey_1736245102594_9.png)] ..." >
+        <p><b>Air Jordan 1 Mule</b></p>
+    <h1><b>No Misses</b></h1>
+    <button>Shop</button>
+       </div> 
+</div>
+</section> -->
+
+  <section>
+  <h3 class="text-3xl m-10">Featured</h3>
+  <div class="grid grid-cols-2 gap-4 h-[700px] w-full">
+
+    <!-- Left big block (spans 2 rows) -->
+    <div class="bg-[url('https://www.nike.com.kw/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw08328948/nk/65d/a/f/6/7/f/65daf67f_929d_411d_bd9b_d6a3162bea41.jpg?sw=700&sh=700&sm=fit&q=100&strip=false')] 
+                bg-cover bg-center row-span-2 flex flex-col justify-end p-6 text-white  h-[400px]">
+      <p class="text-lg font-bold">Nike International Running Package</p>
+      <button class="mt-2 px-4 py-2 bg-white text-black rounded-lg hover:bg-gray-600">Get Notified</button>
+    </div>
+
+    <!-- Top-right small block -->
+    <div class="bg-[url('https://www.nike.com.kw/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dw9af0360e/nk/8d9/8/0/8/3/a/8d98083a_6dca_4aca_a080_0a19cb13d776.jpg?sw=700&sh=700&sm=fit&q=100&strip=false')] 
+                bg-cover bg-center">
+                <!-- <p class="text-lg font-bold">Nike International Running Package</p>
+      <button class="mt-2 px-4 py-2 bg-white text-black rounded-lg hover:bg-gray-600">Get Notified</button> -->
+    </div>
+
+    <!-- Bottom-right small block -->
+    <div class="bg-[url('https://knickgasm.com/cdn/shop/files/Nike-Air-Force-1-x-Skull-N-Roses-Halloween-Knickgasm-1381.jpg?v=1734418962')] 
+                bg-cover bg-center">
+                <!-- <p class="text-lg font-bold">Nike International Running Package</p>
+      <button class="mt-2 px-4 py-2 bg-white text-black rounded-lg hover:bg-gray-600">Get Notified</button> -->
+    </div>
+
+    <!-- Full-width bottom block -->
+    <div class="col-span-2 bg-[url(https://www.dickssportinggoods.com/adobe/dynamicmedia/deliver/dm-aid--43e9d198-1ed1-4520-bef5-9885eb2a178a/DSG_FTW_9419534_SCP_BTSJordanShopRefresh_762025_Hero_d.jpg.webp)] 
+                bg-cover bg-center h-[300px]">
+                <!-- <p class="text-lg font-bold text-white mt-50 ml-20">Air Jordan 1</p>
+      <button class="mt-2 px-4 py-2 bg-white text-black rounded-lg hover:bg-gray-600 ml-23">Shop</button> -->
+    </div>
+
+  </div>
+</section>
+
+<h3 class="text-3xl m-10">Shop By Icons</h3>
+
+<section class="bg-gray-100 flex justify-center items-center min-h-screen">
+  <div class="relative w-11/12 max-w-6xl overflow-x-auto flex space-x-4 snap-x snap-mandatory scroll-smooth no-scrollbar">
+    
+    <!-- Cards -->
+    <div class="min-w-[220px] snap-start bg-white rounded-2xl shadow-md text-center">
+      <img src="https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/cc90c1c8-1310-4219-9753-552babc15d6e/WMNS+JORDAN+HEIR+SERIES+PF.png" class="rounded-t-2xl w-full">
+      <p class="py-2 font-semibold">Cortez</p>
+    </div>
+
+    <div class="min-w-[220px] snap-start bg-white rounded-2xl shadow-md text-center">
+      <img src="https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/6f3eb0cb-320c-431b-a0ab-b397791ca9ac/AIR+JORDAN+1+MID+SE.png" class="rounded-t-2xl w-full">
+      <p class="py-2 font-semibold">Air Jordan 1</p>
+    </div>
+
+    <div class="min-w-[220px] snap-start bg-white rounded-2xl shadow-md text-center">
+      <img src="https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d4413d66-0de9-486c-8f43-530963dc2905/WMNS+AIR+JORDAN+1+RETRO+HI+OG.png" class="rounded-t-2xl w-full">
+      <p class="py-2 font-semibold">Air Force 1</p>
+    </div>
+
+    <div class="min-w-[220px] snap-start bg-white rounded-2xl shadow-md text-center">
+      <img src="https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b0aecb4c-3e97-4080-a944-dcbd89af7ee7/WMNS+AIR+JORDAN+1+RETRO+HI+OG.png" class="rounded-t-2xl w-full">
+      <p class="py-2 font-semibold">V2K</p>
+    </div>
+
+    <div class="min-w-[220px] snap-start bg-white rounded-2xl shadow-md text-center">
+      <img src="https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/7fcafee2-7416-44f2-a0bc-0f34d1f6c8a2/WMNS+AIR+JORDAN+1+MID.png" class="rounded-t-2xl w-full">
+      <p class="py-2 font-semibold">Metcon</p>
+    </div>
+
+    <div class="min-w-[220px] snap-start bg-white rounded-2xl shadow-md text-center">
+      <img src="https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/089ad87a-d959-4fb1-abc9-267a11eacf3e/AIR+JORDAN+1+MID+SE+%28GS%29.png" class="rounded-t-2xl w-full">
+      <p class="py-2 font-semibold">Dunk Low</p>
+    </div>
+
+    <div class="min-w-[220px] snap-start bg-white rounded-2xl shadow-md text-center">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrVWKhAXXVLjL4WPnRGG5emwgX0ZaFYmBOnA&s" class="rounded-t-2xl w-full">
+      <p class="py-2 font-semibold">Blazer Mid</p>
+    </div>
+
+    <div class="min-w-[220px] snap-start bg-white rounded-2xl shadow-md text-center">
+      <img src="https://static.nike.com/a/images/t_PDP_936_v1/f_auto,q_auto:eco,u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b0aecb4c-3e97-4080-a944-dcbd89af7ee7/WMNS+AIR+JORDAN+1+RETRO+HI+OG.png" class="rounded-t-2xl w-full">
+      <p class="py-2 font-semibold">Pegasus</p>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  /* Hide scrollbar but keep scroll */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+</style>
+
+
+<h3 class="text-3xl m-10">Popular Now</h3>
+<section class="bg-gray-50 flex items-center justify-center min-h-screen" style=" /* Hide scrollbar */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }">
+    
+   <div class="w-[90%] mx-auto">
+    
+
+    <div class="relative pb-8">
+      <!-- Line below -->
+      <div class="absolute bottom-0 left-0 w-full h-[1px] bg-gray-200"></div>
+
+      <!-- Carousel container -->
+      <div class="flex overflow-x-auto no-scrollbar space-x-6 scroll-smooth snap-x snap-mandatory pb-6">
+        
+        <!-- Card 1 -->
+
+        <div class="min-w-[300px] bg-white shadow-sm rounded-lg p-4 border snap-start border-white">
+          
+          <img src="https://static.nike.com/a/images/q_auto:eco/t_product_v1/f_auto/dpr_1.0/h_410,c_limit/5e7ca116-aa91-43dd-bc36-007ffe9d3662/pro-sculpt-dri-fit-high-waisted-12-5cm-biker-shorts-PE4jcV2y.png" class="mx-auto mb-3 pb-5 transition-transform duration-500 hover:scale-110" alt="">
+          <h3 class="text-xl font-semibold tracking-tight text-black pb-5">Nike Pro Sculpt</h3>
+          <p class="text-lg font-semibold tracking-tight text-black">MRP : ₹2 495.00 </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="min-w-[300px] bg-white shadow-sm rounded-lg p-4 border snap-start  border-white">
+          <img src="https://static.nike.com/a/images/q_auto:eco/t_product_v1/f_auto/dpr_1.0/h_410,c_limit/95092704-4d36-4048-9af3-9052742e1869/pro-dri-fit-tight-short-sleeve-fitness-top-1qJjkp.png" class="mx-auto mb-3 pb-5 transition-transform duration-500 hover:scale-110" alt="">
+<h3 class="text-xl font-semibold tracking-tight text-black pb-5">Nike Pro</h3>
+<p class="text-lg font-semibold tracking-tight text-black">MRP : ₹1 495.00</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="min-w-[300px] bg-white shadow-sm rounded-lg p-4 border snap-start  border-white">
+          <img src="https://static.nike.com/a/images/q_auto:eco/t_product_v1/f_auto/dpr_1.0/h_410,c_limit/369fa78c-19c6-4130-8386-37d877c97ed4/ace-dri-fit-visor-gbSdPG.png" class="mx-auto mb-3 pb-5 transition-transform duration-500 hover:scale-110" alt="">
+<h3 class="text-xl font-semibold tracking-tight text-black pb-5">Nike Ace </h3>
+          <p class="text-lg font-semibold tracking-tight text-black">MRP : ₹995.00</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="min-w-[300px] bg-white shadow-sm rounded-lg p-4 border snap-start  border-white">
+          <img src="https://static.nike.com/a/images/q_auto:eco/t_product_v1/f_auto/dpr_1.0/h_410,c_limit/4ef2bdf6-65f0-4d37-b401-ff33286d1fb0/academy-older-dri-fit-18cm-football-shorts-8S6rsR.png" class="mx-auto mb-3  pb-5 transition-transform duration-500 hover:scale-110" alt="">
+          <h3 class="text-xl font-semibold tracking-tight text-black pb-5">Nike Academy</h3>
+          <p class="text-lg font-semibold tracking-tight text-black">MRP : ₹1 295.00</p>
+        </div>
+        <!-- CARD 5 -->
+        <div class="min-w-[300px] bg-white shadow-sm rounded-lg p-4 border snap-start  border-white">
+          <img src="https://static.nike.com/a/images/q_auto:eco/t_product_v1/f_auto/dpr_1.0/h_410,c_limit/13b0e1ae-9d21-4f6f-890d-1aba4b0c379d/mc-trainer-3-workout-shoes-snsHKD.png" class="mx-auto mb-3 pb-5 transition-transform duration-500 hover:scale-110" alt="">
+<h3 class="text-xl font-semibold tracking-tight text-black pb-5">Nike MC Trainer 3</h3>
+          <p class="text-lg font-semibold tracking-tight text-black">MRP : ₹5 695.00</p>
+        </div>
+        <!-- CARD 6 -->
+        <div class="min-w-[300px] bg-white shadow-sm rounded-lg p-4 border snap-start  border-white">
+          <img src="https://static.nike.com/a/images/q_auto:eco/t_product_v1/f_auto/dpr_1.0/h_410,c_limit/fe099117-1cbc-4730-8f8b-fad780e208a5/club-unstructured-jdi-cap-ldh198.png" class="mx-auto mb-3 pb-5 transition-transform duration-500 hover:scale-110" alt="">
+<h3 class="text-xl font-semibold tracking-tight text-black pb-5">Nike Club</h3>
+          <p class="text-lg font-semibold tracking-tight text-black">MRP : ₹1 295.00</p>
+        </div>
+        <!-- CARD 7 -->
+        <div class="min-w-[300px] bg-white shadow-sm rounded-lg p-4 border snap-start  border-white">
+          <img src="https://static.nike.com/a/images/q_auto:eco/t_product_v1/f_auto/dpr_1.0/h_410,c_limit/6e24f1ea-2c07-42c1-9290-d00ba8ddd3e9/victory-tour-4-golf-shoes-QG54ps.png" class="mx-auto mb-3 pb-5 transition-transform duration-500 hover:scale-110" alt="">
+<h3 class="text-xl font-semibold tracking-tight text-black pb-5">Nike Vitoury Tour 4</h3>
+          <p class="text-lg font-semibold tracking-tight text-black">MRP : ₹17 495.00</p>
+        </div>
+        <!-- CARD 8 -->
+        <div class="min-w-[300px] bg-white shadow-sm rounded-lg p-4 border snap-start  border-white">
+          <img src="https://static.nike.com/a/images/q_auto:eco/t_product_v1/f_auto/dpr_1.0/h_410,c_limit/0be83369-0431-4092-b37d-399434091e19/nikecourt-slam-dri-fit-15cm-tennis-shorts-moeFVw8M.png" class="mx-auto mb-3 pb-5 transition-transform duration-500 hover:scale-110" alt="">
+<h3 class="text-xl font-semibold tracking-tight text-black pb-5">Nike Court Slam</h3>
+          <p class="text-lg font-semibold tracking-tight text-black">MRP : ₹3 995.00</p>
+        </div>
+        <!-- CARD 9 -->
+        <div class="min-w-[300px] bg-white shadow-sm rounded-lg p-4 border snap-start  border-white">
+          <img src="https://static.nike.com/a/images/q_auto:eco/t_product_v1/f_auto/dpr_1.0/h_410,c_limit/ffa37b71-1c4e-4648-9dbd-e3e17a3383be/dri-fit-form-18cm-unlined-versatile-shorts-X1m0FM.png" class="mx-auto mb-3 pb-5 transition-transform duration-500 hover:scale-110" alt="">
+<h3 class="text-xl font-semibold tracking-tight text-black pb-5">Nike Dri-FIT Form</h3>
+          <p class="text-lg font-semibold tracking-tight text-black">MRP : ₹2 395.00</p>
+        </div>
+        <!-- CARD 10 -->
+        <div class="min-w-[300px] bg-white shadow-sm rounded-lg p-4 border snap-start  border-white">
+          <img src="https://static.nike.com/a/images/q_auto:eco/t_product_v1/f_auto/dpr_1.0/h_410,c_limit/a7f68ae6-59c4-4ed9-a725-00ecec16ff68/pro-365-13cm-shorts-Xtrrs6.png" class="mx-auto mb-3 pb-5 transition-transform duration-500 hover:scale-110" alt="">
+<h3 class="text-xl font-semibold tracking-tight text-black pb-5">Nike Pro 365</h3>
+          <p class="text-lg font-semibold tracking-tight text-black">MRP : ₹1 695.00</p>
+        </div>
+
+      </div>
+      </div>
+    </div>
+  </div>
+  </section>
+
+<h3 class="text-3xl m-10">Shop By Sport</h3> 
+<section class="bg-gray-50 flex items-center justify-center min-h-screen" style=" /* Hide scrollbar */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }">
+    
+   <div class="w-[90%] mx-auto">
+    
+
+    <div class="relative pb-8">
+      <!-- Line below -->
+      <div class="absolute bottom-0 left-0 w-full h-[1px] bg-gray-200"></div>
+
+      <!-- Carousel container -->
+      <div class="flex overflow-x-auto no-scrollbar space-x-6 scroll-smooth snap-x snap-mandatory pb-6">
+
+        <!-- card 1 -->
+        <div class="bg-[url(https://media.istockphoto.com/id/1324617388/photo/rear-view-of-three-asian-runners-running-in-seaside-park.jpg?s=612x612&w=0&k=20&c=2wXlrS_HkOfr5UB07cKkCr_os3ApGpa51YxvEqaXeuY=)] 
+             bg-contain bg-no-repeat min-w-[449px] min-h-[300px] shadow-sm p-4 border snap-start relative">
+
+    <button class="absolute bottom-4 left-5 bg-white text-black border border-white rounded-full w-23 h-10 hover:bg-gray-600">
+        <b>Running</b>
+    </button>
+</div>
+        <!-- card 2 -->
+        <div class="bg-[url(https://cdn.artphotolimited.com/images/59888232b0ba742a2efde168/300x300/jairzinho-psg-marseille-1975.jpg)] 
+             bg-contain bg-no-repeat min-w-[446px] min-h-[300px] shadow-sm p-4 border snap-start relative">
+
+    <button class="absolute bottom-4 left-5 bg-white text-black border border-white rounded-full w-25 h-10 hover:bg-gray-600">
+        <b>Football</b>
+    </button>
+</div>
+        <!-- card 3 -->
+        <div class="bg-[url(https://images2.minutemediacdn.com/image/upload/c_crop,w_2497,h_1664,x_0,y_0/c_fill,w_720,ar_3:2,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/theplayertribune/01fpfx51q781pnfba17z.jpg)] 
+             bg-contain bg-no-repeat min-w-[449px] min-h-[300px] shadow-sm p-4 border snap-start relative">
+
+    <button class="absolute bottom-4 left-5 bg-white text-black border border-white rounded-full w-28 h-10 hover:bg-gray-600">
+        <b>Basketball</b>
+    </button>
+</div>
+        <!-- card 4 -->
+        <div class="bg-[url(https://t4.ftcdn.net/jpg/01/20/75/69/360_F_120756997_1PELclEVhEn9N1HRUdq9ItQFY43yOwtF.jpg)] 
+             bg-contain bg-no-repeat min-w-[449px] min-h-[300px] shadow-sm p-4 border snap-start relative">
+
+    <button class="absolute bottom-4 left-5 bg-white text-black border border-white rounded-full w-40 h-10 hover:bg-gray-600">
+        <b>Training & Gym</b>
+    </button>
+</div>
+        <!-- card 5 -->
+        <div class="bg-[url(https://cdn.artphotolimited.com/images/639b03b6bd40b8bcfdfb06bb/300x300/roger-federer-steady.jpg)] 
+             bg-contain bg-no-repeat min-w-[449px] min-h-[300px] shadow-sm p-4 border snap-start relative">
+
+    <button class="absolute bottom-4 left-5 bg-white text-black border border-white rounded-full w-20 h-10 hover:bg-gray-600">
+        <b>Tennis</b>
+    </button>
+</div>
+        <!-- card 6 -->
+        <div class="bg-[url(https://img.freepik.com/premium-photo/low-section-woman-exercising-gym_1048944-23408048.jpg?semt=ais_hybrid&w=740&q=80)] 
+             bg-contain bg-no-repeat min-w-[448px] min-h-[300px] shadow-sm p-4 border snap-start relative">
+
+    <button class="absolute bottom-4 left-5 bg-white text-black border border-white rounded-full w-20 h-10 hover:bg-gray-600">
+        <b>Yoga</b>
+    </button>
+</div>
+        <!-- card 7 -->
+        <div class="bg-[url(https://as1.ftcdn.net/v2/jpg/00/64/45/76/1000_F_64457689_c7mjLg6H98gctoIROA9I4M5fHWaY20YU.jpg)] 
+             bg-contain bg-no-repeat min-w-[449px] min-h-[300px] shadow-sm p-4 border snap-start relative">
+
+    <button class="absolute bottom-4 left-5 bg-white text-black border border-white rounded-full w-40 h-10 hover:bg-gray-600">
+        <b>Skateboarding</b>
+    </button>
+</div>
+        <!-- card 8 -->
+        <div class="bg-[url(https://t3.ftcdn.net/jpg/05/05/53/74/360_F_505537487_HOtOjqkbXimKqYm6O8KLk4blGQw9jc4i.jpg)] 
+             bg-contain bg-no-repeat min-w-[449px] min-h-[300px] shadow-sm p-4 border snap-start relative">
+
+    <button class="absolute bottom-4 left-5 bg-white text-black border border-white rounded-full w-20 h-10 hover:bg-gray-600">
+        <b>Dance</b>
+    </button>
+</div>
+       
+      </div>
+      </div>
+    </div>
+  </div>
+  </section>
+
+<!-- footer -->
+
+<footer class="bg-white text-gray-800 mt-20 border-t">
+  <div class="max-w-7xl mx-auto px-4 py-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+    
+    <!-- Resources -->
+    <div>
+      <h3 class="font-semibold mb-3">Resources</h3>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:underline">Find A Store</a></li>
+        <li><a href="#" class="hover:underline">Become A Member</a></li>
+        <li><a href="#" class="hover:underline">Running Shoe Finder</a></li>
+        <li><a href="#" class="hover:underline">Product Advice</a></li>
+        <li><a href="#" class="hover:underline">Send Us Feedback</a></li>
+      </ul>
+    </div>
+
+    <!-- Help -->
+    <div>
+      <h3 class="font-semibold mb-3">Help</h3>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:underline">Get Help</a></li>
+        <li><a href="#" class="hover:underline">Order Status</a></li>
+        <li><a href="#" class="hover:underline">Delivery</a></li>
+        <li><a href="#" class="hover:underline">Returns</a></li>
+        <li><a href="#" class="hover:underline">Payment Options</a></li>
+        <li><a href="#" class="hover:underline">Contact Us On Nike.com Inquiries</a></li>
+        <li><a href="#" class="hover:underline">Contact Us On All Other Inquiries</a></li>
+      </ul>
+    </div>
+
+    <!-- Company -->
+    <div>
+      <h3 class="font-semibold mb-3">Company</h3>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:underline">About Nike</a></li>
+        <li><a href="#" class="hover:underline">News</a></li>
+        <li><a href="#" class="hover:underline">Careers</a></li>
+        <li><a href="#" class="hover:underline">Investors</a></li>
+        <li><a href="#" class="hover:underline">Sustainability</a></li>
+        <li><a href="#" class="hover:underline">Impact</a></li>
+        <li><a href="#" class="hover:underline">Report a Concern</a></li>
+      </ul>
+    </div>
+
+    <!-- Location -->
+    <div class="flex justify-start lg:justify-end items-start">
+      <div class="text-sm text-gray-500 ml-50">🌐 India</div>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="border-t mt-6 pt-6 pb-10 px-4 max-w-7xl mx-auto text-sm text-gray-500 flex flex-col lg:flex-row justify-between gap-2">
+    <div>© 2025 Nike, Inc. All rights reserved</div>
+    <div class="flex flex-wrap gap-4">
+      <a href="#" class="hover:underline">Guides</a>
+      <a href="#" class="hover:underline">Terms of Sale</a>
+      <a href="#" class="hover:underline">Terms of Use</a>
+      <a href="#" class="hover:underline">Nike Privacy Policy</a>
+      <a href="#" class="hover:underline">Privacy Settings</a>
+    </div>
+  </div>
+</footer>
+  
+ 
+
+
+<!-- flowbite -->
+ <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+</body>
+</html>
